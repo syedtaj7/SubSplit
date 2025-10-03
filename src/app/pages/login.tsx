@@ -135,7 +135,7 @@ export default function Login() {
             <div className="text-sm">
               <span className="text-gray-600 font-medium tracking-wide">Don&apos;t have an account? </span>
               <button
-                onClick={() => console.log('Navigate to sign up')}
+                onClick={() => router.push('/signup')}
                 className="text-black font-semibold tracking-wide hover:text-gray-700 transition-colors duration-300 underline-offset-4 hover:underline"
               >
                 Sign up
